@@ -1,0 +1,11 @@
+product_id,product_name,current_stock,category,price
+LAPTOP001,Gaming Laptop Pro,25,Electronics,1299.99
+MOUSE002,Wireless Gaming Mouse,150,Accessories,79.99
+KEYBOARD003,Mechanical RGB Keyboard,80,Accessories,149.99
+MONITOR004,4K Ultra HD Monitor,35,Electronics,599.99
+HEADPHONE005,Noise Cancelling Headphones,60,Accessories,299.99
+TABLET006,Digital Drawing Tablet,40,Electronics,399.99
+SPEAKER007,Bluetooth Speaker,120,Accessories,89.99
+WEBCAM008,HD Webcam,25,Accessories,129.99
+CHARGER009,USB-C Fast Charger,200,Accessories,29.99
+PHONE010,Latest Smartphone,15,Electronics,999.99

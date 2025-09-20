@@ -1,0 +1,18 @@
+product_id,product_name,category,base_daily_sales,seasonality,price_tier,initial_stock,current_stock
+LAPTOP001,Gaming Laptop,Electronics,0.8,1.2,High,50,44
+LAPTOP002,Business Laptop,Electronics,1.2,1.1,High,45,169
+PHONE001,Smartphone,Electronics,2.5,1.5,High,80,10
+TABLET001,Tablet,Electronics,1.5,1.3,Medium,60,18
+MONITOR001,4K Monitor,Electronics,1.0,1.0,Medium,40,94
+MOUSE001,Wireless Mouse,Accessories,3.5,0.9,Low,150,408
+KEYBOARD001,Mechanical Keyboard,Accessories,2.8,0.8,Medium,120,250
+HEADPHONE001,Bluetooth Headphones,Accessories,4.2,1.1,Medium,200,5
+CHARGER001,USB-C Charger,Accessories,5.0,0.8,Low,300,94
+CABLE001,HDMI Cable,Accessories,4.5,0.7,Low,250,106
+SHIRT001,T-Shirt,Clothing,8.0,1.8,Low,400,19
+JACKET001,Winter Jacket,Clothing,2.0,2.5,High,80,16
+SHOES001,Sneakers,Clothing,3.5,1.4,Medium,150,19
+BOOK001,Programming Book,Books,1.8,1.0,Medium,100,9
+BOOK002,Fiction Novel,Books,2.2,0.9,Low,120,12
+LAMP001,LED Lamp,Home,1.5,1.2,Medium,60,155
+VASE001,Decorative Vase,Home,0.8,1.6,Medium,40,205
